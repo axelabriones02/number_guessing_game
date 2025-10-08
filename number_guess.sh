@@ -1,3 +1,5 @@
+# Connect to PostgreSQL database
+PSQL="psql --username=freecodecamp --dbname=number_guess -t --no-align -c"
 # Ask for guesses
 echo "Guess the secret number between 1 and 1000:"
 NUMBER_OF_GUESSES=0
